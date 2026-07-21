@@ -20,13 +20,10 @@ createRoot(document.getElementById("root")).render(
     <BrowserRouter>
       <Routes>
         <Route element={<Layout />}>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/create" element={<CreatePollPage />} />
-          <Route path="/polls/:id" element={<PollPage />} />
-          <Route
-            path="/polls/:id/results"
-            element={<ResultsPage />}
-          />
+          <Route index element={<HomePage />} />
+          <Route path="create" element={<CreatePollPage />} />
+          <Route path="polls/:id" element={<PollPage />} />
+          <Route path="polls/:id/results" element={<ResultsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
